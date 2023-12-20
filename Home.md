@@ -8,7 +8,7 @@ This page contains all ideas and proposals related to development of [LSP Plugin
     * [Parametric Equalizer](wiki/Proposals:-Parametric-Equalizer)
     * [Compressor](wiki/Proposals:-Compressor)
     * [Limiter](wiki/Proposals:-Limiter)
-  * (Overall UI proposals)[wiki/Proposals:-UI]
+  * [Overall UI proposals](wiki/Proposals:-UI)
 
 ## Links
 
