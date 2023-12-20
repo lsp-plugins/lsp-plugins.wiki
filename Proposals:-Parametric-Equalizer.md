@@ -35,7 +35,6 @@
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/3834fcea-25ce-414a-9d35-d53924324fca)
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/7dd134b4-354c-4165-8290-90403592d77e)
 
-- Added after 18.12.2023
 - [ ] Interpolate FFT output
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/1806c029-4322-4bee-9c7b-e0014fd96558)
@@ -46,7 +45,6 @@
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/ad2fe0c1-3083-4a2e-89b5-12aa4d5541cd)
 
-- Added after 20.12.2023
 - [ ] Hide this knob when AUTO button isn't active
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/7dd7df40-4fcc-46b7-9aa4-bcac46a0edc0)
