@@ -9,4 +9,4 @@
 - [ ] The ability to set "reference" output volume as it is in FabFilter Pro L 2
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-limiter/assets/19251320/d056a28a-dbde-48dd-b1a3-9e1300f8a022)
-- [ ] _(duplicate but still)_ True Peak mode
+- [ ] True Peak mode
