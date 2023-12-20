@@ -5,7 +5,7 @@ This page contains all ideas and proposals related to development of [LSP Plugin
 ## Proposals
 
   * Plugin-related proposals
-    * [Parametric Equalizer](/proposals/para_equalizer.md)
+    * [Parametric Equalizer](wiki/proposals/para_equalizer.md)
     * [[proposals:plugins:compressor|Compressor]]
     * [[proposals:plugins:limiter|Limiter]]
   * [[proposals:ui|Overall UI proposals]]
