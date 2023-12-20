@@ -1,21 +1,21 @@
-- [ ] Enable FFT by default
+- [x] Enable FFT by default
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/51e48836-d676-4c7c-b32c-c17f576a5668)
-- [ ] Pre + Post FFT option
+- [x] Pre + Post FFT option
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/cd0f004d-fdcc-47cc-97a2-6d3d62085fc5)
-- [ ] Reasonable gain range by default (not 36 db 🤯) (make a dropdown list like in FabFilte Pro Q3 with 6db, 12db, 24db, 36db options and select 12db by default)
+- [x] Reasonable gain range by default (not 36 db 🤯) (make a dropdown list like in FabFilte Pro Q3 with 6db, 12db, 24db, 36db options and select 12db by default)
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/26d8c832-5e39-4094-9bf6-77e6e1c0f20b)
 - [ ] Highlight the filter when user clicks on the corresponding point
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/4323d40b-cbfd-4277-9e29-77c563340c1d)
-- [ ] Make points bigger
+- [x] Make points bigger
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/37508ee7-b07b-4d23-b625-0550350f0a6a)
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/477d5eb5-8b2b-4d25-aa9d-b6a5c94b87a6)
 - [ ] Don't hide points of muted filters
-- [ ] Show the gain near the point
+- [x] Show the gain near the point
 
 ![image](https://github.com/lsp-plugins/lsp-plugins-para-equalizer/assets/19251320/b2d90618-55b1-4e3c-a2b2-7695e0725fc3)
 - [ ] Don't show unused filters at the bottom
